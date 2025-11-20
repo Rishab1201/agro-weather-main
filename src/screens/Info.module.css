@@ -1,0 +1,411 @@
+/* Info.module.css */
+
+
+.infoContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  transition: background-color 0.3s ease; 
+ 
+  
+}
+
+
+
+.infoContainer.hovered {
+  background-color: #f2f2f2;
+}
+
+.dropdownContainer {
+  position: relative;
+  display: inline-block;
+  text-align: center;
+}
+
+
+.dropdownHeader {
+  cursor: pointer;
+  padding: 10px 20px;
+  font-weight: bold;
+  font-size: 22px;
+  transition: background-color 0.3s ease;
+  border: 2px solid black;
+  border-radius: 15px;
+}
+
+.dropdownHeader:hover {
+  background-color: #74f9c8;
+}
+
+.dropdownList {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-top: none;
+  width: auto;
+  max-height: 350px;
+  overflow-y: scroll;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+  display: none;
+  font-size: 20px;
+}
+
+
+
+.dropdownContainer:hover .dropdownList {
+  display: block;
+}
+
+.sdropdown:hover .dropdownList {
+  display: block;
+}
+
+
+.dropdownItem {
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.dropdownItem:hover {
+  background-color: #f2f2f2;
+}
+
+
+.sdropdown {
+  position: relative;
+  text-align: center;
+  display: inline-block;
+}
+
+.sdropdown .dropdownHeader {
+  cursor: pointer;
+  padding: 10px 20px;
+  font-weight: bold;
+  font-size: 22px;
+  transition: background-color 0.3s ease;
+  border: 2px solid black;
+  border-radius: 15px;
+}
+
+.sdropdown .dropdownHeader:hover {
+  background-color: #74f9c8;
+}
+
+.sdropdown .dropdownList {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background-color: white;
+  border: 1px solid #ddd;
+  border-top: none;
+  width: 100%;
+  max-height: 350px;
+  overflow-y: scroll;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+  display: none;
+  font-size: 20px;
+}
+
+.sdropdown:hover .dropdownList {
+  display: block;
+}
+
+.sdropdown .dropdownItem {
+  padding: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.sdropdown .dropdownItem:hover {
+  background-color: #f2f2f2;
+}
+
+
+.selected {
+  background-color: #74f9c8;
+  color: white;
+}
+
+/* map */
+
+.mapSection {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.mapImage {
+  width: 1100px; 
+  height: 750px; 
+}
+
+
+
+
+.locationSymbol {
+  position: absolute;
+  width: 15px;
+  height: 15px;
+  background-color: red; 
+  border-radius: 50%;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  transition: box-shadow 0.3s ease; 
+}
+
+
+.locationSymbol:hover {
+  box-shadow: 0px 0px 15px rgba(255, 0, 0, 0.8); 
+}
+
+.selected {
+  background-color: transparent;
+  color: black;
+  
+}
+
+.locationSymbolsContainer {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.mapSection {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+.symbolName {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #ffffff;
+  padding: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 22px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 100px;
+  text-align: center;
+  box-shadow: 0px 2px 5px rgba(0, 0, 0, 0.1);
+  z-index: 1;
+}
+
+.mapHeading {
+  font-size: 24px;
+  font-weight: bold;
+  margin: 20px;
+  text-align: center;
+  text-transform: uppercase;
+  text-shadow: 0px 1px 2px rgba(0, 0, 0, 0.5);
+  font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+  
+}
+
+
+@media (max-width: 320px) {
+  .infoContainer {
+    flex-direction: column;
+    padding: 5px 0;
+  }
+
+  .infoContainer.hovered {
+    background-color: transparent;
+  }
+
+  .dropdownContainer,
+  .sdropdown {
+    text-align: left;
+    width: 100%;
+  }
+
+  .dropdownHeader,
+  .sdropdown .dropdownHeader {
+    font-size: 18px;
+    padding: 8px 15px;
+    border-radius: 10px;
+  }
+
+  .dropdownList,
+  .sdropdown .dropdownList {
+    max-height: 200px;
+    font-size: 16px;
+  }
+
+  .locationSymbol {
+    width: 10px;
+    height: 10px;
+  }
+
+  .symbolName {
+    top: -20px;
+    font-size: 16px;
+    min-width: 80px;
+  }
+
+  .mapHeading {
+    font-size: 20px;
+    margin: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .infoContainer {
+    flex-direction: column;
+    padding: 5px 0;
+  }
+
+  .infoContainer.hovered {
+    background-color: transparent;
+  }
+
+  .dropdownContainer,
+  .sdropdown {
+    text-align: left;
+    width: 100%;
+  }
+
+  .dropdownHeader,
+  .sdropdown .dropdownHeader {
+    font-size: 18px;
+    padding: 8px 15px;
+    border-radius: 10px;
+  }
+
+  .dropdownList,
+  .sdropdown .dropdownList {
+    max-height: 200px;
+    font-size: 16px;
+  }
+
+  .locationSymbol {
+    width: 10px;
+    height: 10px;
+  }
+
+  .symbolName {
+    top: -20px;
+    font-size: 16px;
+    min-width: 80px;
+  }
+
+  .mapHeading {
+    font-size: 20px;
+    margin: 10px;
+  }
+}
+@media (max-width: 760px) {
+  .infoContainer {
+    flex-direction: column;
+    padding: 5px 0;
+  }
+
+  .infoContainer.hovered {
+    background-color: transparent;
+  }
+
+  .dropdownContainer,
+  .sdropdown {
+    text-align: left;
+    width: 100%;
+  }
+
+  .dropdownHeader,
+  .sdropdown .dropdownHeader {
+    font-size: 18px;
+    padding: 8px 15px;
+    border-radius: 10px;
+  }
+
+  .dropdownList,
+  .sdropdown .dropdownList {
+    max-height: 200px;
+    font-size: 16px;
+  }
+
+  .locationSymbol {
+    width: 10px;
+    height: 10px;
+  }
+
+  .symbolName {
+    top: -20px;
+    font-size: 16px;
+    min-width: 80px;
+  }
+
+  .mapHeading {
+    font-size: 20px;
+    margin: 10px;
+  }
+}
+@media (max-width: 1025px) {
+  .infoContainer {
+    flex-direction: column;
+    padding: 5px 0;
+  }
+
+  .infoContainer.hovered {
+    background-color: transparent;
+  }
+
+  .dropdownContainer,
+  .sdropdown {
+    text-align: left;
+    width: 100%;
+  }
+
+  .dropdownHeader,
+  .sdropdown .dropdownHeader {
+    font-size: 18px;
+    padding: 8px 15px;
+    border-radius: 10px;
+  }
+
+  .dropdownList,
+  .sdropdown .dropdownList {
+    max-height: 200px;
+    font-size: 16px;
+  }
+
+  .locationSymbol {
+    width: 10px;
+    height: 10px;
+  }
+
+  .symbolName {
+    top: -20px;
+    font-size: 16px;
+    min-width: 80px;
+  }
+
+  .mapHeading {
+    font-size: 20px;
+    margin: 10px;
+  }
+}
+
+.loader {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  font-weight: bold;
+  height: 100vh;
+}
+

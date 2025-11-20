@@ -1,0 +1,506 @@
+/* district.module.css */
+
+.district {
+  
+  overflow-x: hidden;
+}
+
+
+
+.container {
+  margin-top:10px;
+  margin-left: 15px;
+  position: absolute;
+  display: flex;
+  align-items: flex-start;
+}
+.options {
+  margin-top: 10px;
+  justify-content: center;
+  align-items: center;
+  margin-right: 20px;
+  display: flex;
+}
+
+.option {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  white-space: normal;
+  line-height: 1.2;
+  justify-content: center;
+  margin-right: 5px;
+  font-size: 16px;
+  color: rgb(28, 14, 0);
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 30px;
+  padding: 5px 10px; 
+  border: 1px solid  rgba(74, 249, 141, 0.926);
+  border-radius: 8px;
+  background-color:  rgba(74, 249, 141, 0.926);
+  box-shadow: 0px 5px 8px rgba(0, 44, 17, 0.992);
+  text-shadow: 0px 1px 2px rgba(0, 0, 0, 0.5);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease; 
+}
+
+.option:hover {
+  background-color:   rgba(131, 227, 244, 0.926);
+  box-shadow: 0 4px 6px rgba(2, 91, 106, 0.926);
+}
+
+.head h3{
+  margin-top: 4px;
+  position: absolute;
+  font-size: 25px;
+  font-weight: 600;
+  color: rgba(0, 25, 10, 0.926);
+  margin-left: 65px;
+  text-shadow: 0px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.contentBox {
+  position: absolute;
+  margin-left: 6px;
+  width: 500px;
+  height: 1000px;
+  margin-top: 50px;
+  opacity: 1; 
+  z-index: 10;
+}
+
+.content {
+  margin-top: 50px;
+  padding: 20px;
+  border: 1px solid #243004;
+  background-color: #bfcaa0;
+}
+
+.content h2 {
+  font-size: 20px;
+  text-align: center; 
+  margin-top: 0; 
+  margin-bottom: 10px;
+ font-weight: 700;
+}
+
+.content p {
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6; 
+}
+
+.content strong {
+  font-weight: 600; 
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+.content .points {
+  margin-top: 15px; 
+}
+
+
+.pointLine {
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.6;
+  color: black
+ 
+}
+
+
+
+
+.districtHeading {
+  font-size: 40px;
+  font-weight: bold;
+  color: rgb(5, 26, 1);
+  margin-top: 5px;
+  text-align: center;
+}
+.sub {
+  text-align: center;
+  font-size: 24px;
+  
+  animation: colorChange 3s infinite;
+}
+
+@keyframes colorChange {
+  0% {
+    color:  #b68515;
+  }
+  33.33% {
+    color: #03698b;
+  }
+  66.66% {
+    color: #15a62d;
+  }
+  100% {
+    color:  #b68515;
+  }
+}
+
+
+.sectionHeading {
+  position: relative;
+  font-size: 28px;
+  font-weight: bold;
+  margin-top: 40px;
+  color: rgba(1, 24, 28, 0.926);
+  text-align: center;
+   text-shadow: 0px 1px 2px rgba(0, 0, 0, 0.5);
+ 
+}
+
+
+
+.cropBoxes {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 20px;
+  justify-content: center; 
+  align-items: stretch; 
+}
+
+.cropBox {
+  border: 1px solid rgba(27, 130, 148, 0.926);
+  border-radius: 10px;
+  padding: 20px;
+  width: 17%;
+  box-shadow: 0px 5px 8px rgba(1, 58, 68, 0.926);
+  background-color:  rgba(152, 222, 234, 0.926);
+  margin-right: 15px; 
+  margin-bottom: 20px;
+  display: flex; 
+  flex-direction: column; 
+}
+
+.cropBox h3 {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: rgba(2, 37, 56, 0.926);
+  text-shadow: 0px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+.cropBox ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  flex-grow: 1; 
+}
+
+.cropBox ul li {
+  font-size: 20px;
+  text-align: center;
+  margin-bottom: 5px;
+  color: rgba(2, 32, 38, 0.926);
+  text-shadow: 0px 1px 2px rgba(0, 0, 0, 0.5);
+}
+
+@media (max-width: 768px) {
+  .districtHeading {
+    font-size: 32px;
+  }
+  
+  .sub {
+    font-size: 20px;
+  }
+  
+  .sectionHeading {
+    font-size: 24px;
+    margin-top: 30px;
+  }
+ 
+  .cropList {
+    font-size: 16px;
+  }
+  
+  .cropBox {
+    width: calc(50% - 20px); 
+  }
+}
+
+
+@media (max-width: 480px) {
+  .districtHeading {
+    font-size: 28px;
+  }
+  
+  .sub {
+    font-size: 18px;
+  }
+  
+  .sectionHeading {
+    font-size: 20px;
+    margin-top: 20px;
+  }
+  
+ 
+  
+  .cropBox {
+    width: 100%;
+    margin: 10px 0;
+  }
+}
+
+.checkWeatherContainer {
+  position: absolute;
+  top: 120px;
+  right: 10px;
+}
+
+.checkWeatherButton {
+  padding: 10px 20px;
+  background-color: #b68515;
+  border: 2px solid #af7e0a;
+  color: #201701;
+  border-radius: 7px;
+  cursor: pointer;
+  box-shadow: 0px 5px 8px #201701;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.checkWeatherButton:hover {
+  background-color:  #dcb55b;
+}
+
+
+
+@media (max-width: 320px) {
+  /* Modify styles for screens up to 320px in width */
+
+  .container {
+    margin-left: 5px;
+  }
+
+  .options {
+    margin-top: 5px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-right: 0;
+    flex-direction: column;
+  }
+
+  .option {
+    font-size: 12px;
+    margin-top: 5px;
+    padding: 3px 6px;
+    width: 100%;
+  }
+
+  .head h3 {
+    font-size: 14px;
+    margin-left: 20px;
+  }
+
+  .contentBox {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  .content h2 {
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 8px;
+  }
+
+  .content strong {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+
+  .pointLine {
+    font-size: 14px;
+  }
+
+  .districtHeading {
+    font-size: 18px;
+    margin-top: 5px;
+  }
+
+  .sub {
+    font-size: 12px;
+  }
+
+  .sectionHeading {
+    font-size: 16px;
+    margin-top: 15px;
+  }
+
+  .cropBox {
+    width: 100%;
+    margin: 5px 0;
+  }
+
+  .checkWeatherContainer {
+    top: 60px;
+  }
+
+  .checkWeatherButton {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  /* Modify styles for screens up to 480px in width */
+
+  .container {
+    margin-left: 5px;
+  }
+
+  .options {
+    margin-top: 5px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-right: 0;
+    flex-direction: column;
+  }
+
+  .option {
+    font-size: 12px;
+    margin-top: 5px;
+    padding: 3px 6px;
+    width: 100%;
+  }
+
+  .head h3 {
+    font-size: 14px;
+    margin-left: 20px;
+  }
+
+  .contentBox {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  .content h2 {
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 8px;
+  }
+
+  .content strong {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+
+  .pointLine {
+    font-size: 14px;
+  }
+
+  .districtHeading {
+    font-size: 18px;
+    margin-top: 5px;
+  }
+
+  .sub {
+    font-size: 12px;
+  }
+
+  .sectionHeading {
+    font-size: 16px;
+    margin-top: 15px;
+  }
+
+  .cropBox {
+    width: 100%;
+    margin: 5px 0;
+  }
+
+  .checkWeatherContainer {
+    top: 60px;
+  }
+
+  .checkWeatherButton {
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 760px) {
+  /* Modify styles for screens up to 760px in width */
+
+  .container {
+    margin-left: 5px;
+  }
+
+  .options {
+    margin-top: 5px;
+    justify-content: flex-start;
+    align-items: flex-start;
+    margin-right: 0;
+    flex-direction: column;
+  }
+
+  .option {
+    font-size: 14px;
+    margin-top: 5px;
+    padding: 5px 8px;
+    width: 100%;
+  }
+
+  .head h3 {
+    font-size: 16px;
+    margin-left: 20px;
+  }
+
+  .contentBox {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 10px;
+  }
+
+  .content h2 {
+    font-size: 16px;
+    margin-top: 0;
+    margin-bottom: 8px;
+  }
+
+  .content strong {
+    font-size: 14px;
+    margin-bottom: 6px;
+  }
+
+  .pointLine {
+    font-size: 14px;
+  }
+
+  .districtHeading {
+    font-size: 24px;
+    margin-top: 5px;
+  }
+
+  .sub {
+    font-size: 14px;
+  }
+
+  .sectionHeading {
+    font-size: 18px;
+    margin-top: 15px;
+  }
+
+  .cropBox {
+    width: 100%;
+    margin: 5px 0;
+  }
+
+  .checkWeatherContainer {
+    top: 80px;
+  }
+
+  .checkWeatherButton {
+    padding: 8px 16px;
+    font-size: 14px;
+  }
+}
